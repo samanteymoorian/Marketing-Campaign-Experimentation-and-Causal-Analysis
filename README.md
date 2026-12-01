@@ -293,19 +293,4 @@ Based on the results, the following recommendations are proposed:
 - Average Treatment Effect (ATE)
 - Heterogeneous Treatment Effect Analysis
 
-## 11. Repository Structure
-
-- `Marketing-Campaign-Experimentation-and-Causal-Analysis.ipynb` — Complete experimental analysis, statistical methodology, visualizations, and results.
-- `figures/` — Visualizations of experimental validation, campaign performance, confidence intervals, and heterogeneous treatment effects.
-- `README.md` — Project overview, methodology, key findings, and business recommendations.
-
-## 12. Running the Project
-
-Install the required Python libraries:
-
-`pip install pandas numpy scipy statsmodels matplotlib jupyter`
-
-Open and execute the [Jupyter Notebook](Marketing-Campaign-Experimentation-and-Causal-Analysis.ipynb).
-
-The dataset is loaded directly from its online source within the notebook, so a separate local dataset download is not required when the source is accessible.
 
